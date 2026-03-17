@@ -1,0 +1,19 @@
+<div class="shell">
+  <header class="shell__header">
+    <div class="shell__header-inner">
+      <a class="brand" routerLink="/">Angular Liquid Glass Samples</a>
+
+      <nav class="nav" aria-label="Sample pages">
+        @for (item of navItems; track item.path) {
+          <a class="nav__link" [routerLink]="item.path" routerLinkActive="is-active">
+            {{ item.label }}
+          </a>
+        }
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell__main">
+    <router-outlet />
+  </main>
+</div>
